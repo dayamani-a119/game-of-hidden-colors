@@ -1,0 +1,82 @@
+*{
+    margin: 0%;
+    padding: 0%;
+} 
+html,body{
+    height: 100%;
+    width: 100%;
+    
+    
+}
+
+.shape{
+    
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 1px solid black;
+    display: flex;
+    background-color: mediumorchid;
+}
+div{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#circle1{
+    position: relative;
+    top: 100px;
+    translate: 170px;
+    margin-top: 80px;
+}
+
+#circle3{
+    position: relative;
+    bottom:100px ;
+    translate: -60px;
+    margin-bottom: 90px;
+    
+}
+#circle7{
+    position: relative;
+    top: 100px;
+    translate: -170px;
+    margin-top: 80px;
+}
+#circle5{
+    position: relative;
+    bottom:100px ;
+    translate: 40px;
+    margin-bottom: 60px;
+    
+} 
+#circle4{
+    position: relative;
+    bottom:180px ;
+     margin-bottom: 60px;
+}
+#circle1:hover{
+    background-color: salmon;
+    
+}
+#circle2:hover{
+    background-color: brown;
+}
+#circle3:hover{
+    background-color: cyan;
+}
+#circle4:hover{
+    background-color: firebrick;
+}
+#circle5:hover{
+    background-color: goldenrod;
+}
+#circle6:hover{
+    background-color: lightseagreen;
+}
+#circle7:hover{
+    background-color: darkslateblue;
+}
